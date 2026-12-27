@@ -1,0 +1,15 @@
+{
+  "name": "Recall — spaced repetition flashcards",
+  "short_name": "Recall",
+  "description": "Personal flashcards with spaced repetition. Your data stays in your own file.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f5f3ff",
+  "theme_color": "#4f46e5",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}

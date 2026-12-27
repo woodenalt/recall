@@ -1,0 +1,23 @@
+{"app":"recall","version":1,"exported":"2026-11-16T03:34:03.187Z","device":"sample",
+"cards":[
+{"id":"mwiplsj5yvysw4","front":"{red}headwind{/red}","back":"A force or trend that **slows progress**.\n\n> Rising rates are a headwind for housing.","tags":["vocab","finance"],"deck":"English","bg":"yellow","src":"","created":1793072043185,"updated":1793072043185,"fsrs":{"s":10.740509247175087,"d":5.272967931287446,"last":1794022503186,"reps":2,"lapses":0,"due":1794972903186}},
+{"id":"mwiplsj6af33fl","front":"mitigate","back":"{green}to reduce{/green} the severity or impact of something\n\n- *mitigate risk*\n- *mitigate losses*","tags":["vocab"],"deck":"English","bg":"","src":"","created":1793075643185,"updated":1793075643185,"fsrs":{"s":3.173,"d":5.282434422319005,"last":1794108843186,"reps":1,"lapses":0,"due":1794368043186}},
+{"id":"mwiplsj6x0qfh4","front":"The central bank signalled a more {orange}hawkish{/orange} stance.","back":"**hawkish** = favoring higher interest rates to fight inflation\n\n| Term | Meaning | Rates |\n|---|---|---|\n| {red}hawkish{/red} | fights inflation | ↑ |\n| {blue}dovish{/blue} | supports growth | ↓ |","tags":["sentence","finance"],"deck":"English","bg":"blue","src":"","created":1793079243185,"updated":1793079243185,"fsrs":{"s":3.446678911026593,"d":6.473291771547592,"last":1793676903187,"reps":2,"lapses":0,"due":1793936103187}},
+{"id":"mwiplsj6od2i8x","front":"net interest margin (NIM)","back":"Interest earned on assets **minus** interest paid on liabilities, as a % of earning assets.\n\n==Higher NIM== = more profitable lending.","tags":["bank"],"deck":"Finance","bg":"green","src":"","created":1793082843185,"updated":1793082843185,"fsrs":{"s":15.69105,"d":3.2245015893713678,"last":1794627243187,"reps":1,"lapses":0,"due":1796009643187}},
+{"id":"mwiplsj6d7bmm3","front":"ubiquitous","back":"present or found everywhere\n\n{purple}Smartphones are ubiquitous.{/purple}","tags":["vocab"],"deck":"English","bg":"","src":"","created":1793086443185,"updated":1793086443185,"fsrs":{"s":0.5666983024925972,"d":7.176636167311107,"last":1794023103187,"reps":2,"lapses":0,"due":1794195903187}},
+{"id":"mwiplsj6094wqr","front":"“Going forward, we expect margins to remain under pressure.”","back":"Typical earnings-call phrase: **going forward** = from now on.\n\nUse it to introduce a forecast.","tags":["sentence","work"],"deck":"English","bg":"pink","src":"","created":1793090043185,"updated":1793090043185,"fsrs":null},
+{"id":"mwiplsj6p6mu8n","front":"tailwind","back":"A force or trend that **helps progress**; opposite of headwind.","tags":["vocab","finance"],"deck":"English","bg":"","src":"","created":1793093643185,"updated":1793093643185,"fsrs":null},
+{"id":"mwiplsj6uqrqog","front":"mitigation 缓解","back":"{blue}缓解；减轻{/blue}\n\n减少风险或损失的措施。","tags":["vocab"],"deck":"English","bg":"purple","src":"","created":1793097243185,"updated":1793097243185,"fsrs":null},
+{"id":"mwiplsj6tqxr5y","front":"accretive","back":"adding value, e.g. an acquisition that **increases** earnings per share","tags":["M&A"],"deck":"Finance","bg":"","src":"","created":1793100843185,"updated":1793100843185,"fsrs":null},
+{"id":"mwiplsj6aqalwu","front":"Basel III","back":"- Capital: CET1 ≥ {red}4.5%{/red}\n- Leverage ratio ≥ {red}3%{/red}\n- Liquidity: LCR, NSFR","tags":["bank","regulation"],"deck":"Finance","bg":"yellow","src":"","created":1793104443185,"updated":1793104443185,"fsrs":null}
+],
+"reviews":[
+["mwiplsj5yvysw4",1793763243186,3],
+["mwiplsj5yvysw4",1794022503186,3],
+["mwiplsj6af33fl",1794108843186,3],
+["mwiplsj6x0qfh4",1793590443187,2],
+["mwiplsj6x0qfh4",1793676903187,3],
+["mwiplsj6od2i8x",1794627243187,4],
+["mwiplsj6d7bmm3",1794022443187,1],
+["mwiplsj6d7bmm3",1794023103187,3]
+]}
